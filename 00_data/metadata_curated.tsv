@@ -1,0 +1,61 @@
+run_id	parquet	experiment	well	well_label_instrument	cell_line	treatment	time_min	mix_composition	use
+R0927	20240927_AV224504_CPKOL-0007_RawCellStats.parquet	h2o2_0_30	A1	A549	A549	none	0		main
+R0927	20240927_AV224504_CPKOL-0007_RawCellStats.parquet	h2o2_0_30	B1	HCT116	HCT116	none	0		main
+R0927	20240927_AV224504_CPKOL-0007_RawCellStats.parquet	h2o2_0_30	C1	HEPG2	HepG2	none	0		main
+R0927	20240927_AV224504_CPKOL-0007_RawCellStats.parquet	h2o2_0_30	D1	MCF7	MCF7	none	0		main
+R0927	20240927_AV224504_CPKOL-0007_RawCellStats.parquet	h2o2_0_30	E1	A549_MCF7	Mix-2	none	0	A549+MCF7	mix
+R0927	20240927_AV224504_CPKOL-0007_RawCellStats.parquet	h2o2_0_30	F1	A549_MCF7_HEPG2	Mix-3	none	0	A549+MCF7+HepG2	mix
+R0927	20240927_AV224504_CPKOL-0007_RawCellStats.parquet	h2o2_0_30	A2	A549_H2O2	A549	H2O2	30		main
+R0927	20240927_AV224504_CPKOL-0007_RawCellStats.parquet	h2o2_0_30	B2	HCT116_H2O2	HCT116	H2O2	30		main
+R0927	20240927_AV224504_CPKOL-0007_RawCellStats.parquet	h2o2_0_30	C2	HEPG2_H2O2	HepG2	H2O2	30		main
+R0927	20240927_AV224504_CPKOL-0007_RawCellStats.parquet	h2o2_0_30	D2	MCF7_H2O2	MCF7	H2O2	30		main
+R0927	20240927_AV224504_CPKOL-0007_RawCellStats.parquet	h2o2_0_30	E2	A549-MCF7_H2O2	Mix-2	H2O2	30	A549+MCF7	mix
+R0927	20240927_AV224504_CPKOL-0007_RawCellStats.parquet	h2o2_0_30	F2	A549-MHEPG2-MCF7	Mix-3	H2O2	30	A549+MCF7+HepG2	mix
+R0418	20250418_AV224101_CPKOL-0023_RawCellStats.parquet	h2o2_0_5_15	A1		A549	none	0		main
+R0418	20250418_AV224101_CPKOL-0023_RawCellStats.parquet	h2o2_0_5_15	B1		HCT116	none	0		main
+R0418	20250418_AV224101_CPKOL-0023_RawCellStats.parquet	h2o2_0_5_15	C1		A549	H2O2	5		main
+R0418	20250418_AV224101_CPKOL-0023_RawCellStats.parquet	h2o2_0_5_15	D1		HCT116	H2O2	5		main
+R0418	20250418_AV224101_CPKOL-0023_RawCellStats.parquet	h2o2_0_5_15	E1		A549	H2O2	15		main
+R0418	20250418_AV224101_CPKOL-0023_RawCellStats.parquet	h2o2_0_5_15	F1		HCT116	H2O2	15		main
+R0418	20250418_AV224101_CPKOL-0023_RawCellStats.parquet	h2o2_0_5_15	A2		HepG2	none	0		main
+R0418	20250418_AV224101_CPKOL-0023_RawCellStats.parquet	h2o2_0_5_15	B2		MCF7	none	0		main
+R0418	20250418_AV224101_CPKOL-0023_RawCellStats.parquet	h2o2_0_5_15	C2		HepG2	H2O2	5		main
+R0418	20250418_AV224101_CPKOL-0023_RawCellStats.parquet	h2o2_0_5_15	D2		MCF7	H2O2	5		main
+R0418	20250418_AV224101_CPKOL-0023_RawCellStats.parquet	h2o2_0_5_15	E2		HepG2	H2O2	15		main
+R0418	20250418_AV224101_CPKOL-0023_RawCellStats.parquet	h2o2_0_5_15	F2		MCF7	H2O2	15		main
+R0421	20250421_AV224101_CPKOL-0024_RawCellStats.parquet	h2o2_0_5_15	A1		A549	none	0		main
+R0421	20250421_AV224101_CPKOL-0024_RawCellStats.parquet	h2o2_0_5_15	B1		HCT116	none	0		main
+R0421	20250421_AV224101_CPKOL-0024_RawCellStats.parquet	h2o2_0_5_15	C1		A549	H2O2	5		main
+R0421	20250421_AV224101_CPKOL-0024_RawCellStats.parquet	h2o2_0_5_15	D1		HCT116	H2O2	5		main
+R0421	20250421_AV224101_CPKOL-0024_RawCellStats.parquet	h2o2_0_5_15	E1		A549	H2O2	15		main
+R0421	20250421_AV224101_CPKOL-0024_RawCellStats.parquet	h2o2_0_5_15	F1		HCT116	H2O2	15		main
+R0421	20250421_AV224101_CPKOL-0024_RawCellStats.parquet	h2o2_0_5_15	A2		HepG2	none	0		main
+R0421	20250421_AV224101_CPKOL-0024_RawCellStats.parquet	h2o2_0_5_15	B2		MCF7	none	0		main
+R0421	20250421_AV224101_CPKOL-0024_RawCellStats.parquet	h2o2_0_5_15	C2		HepG2	H2O2	5		main
+R0421	20250421_AV224101_CPKOL-0024_RawCellStats.parquet	h2o2_0_5_15	D2		MCF7	H2O2	5		main
+R0421	20250421_AV224101_CPKOL-0024_RawCellStats.parquet	h2o2_0_5_15	E2		HepG2	H2O2	15		main
+R0421	20250421_AV224101_CPKOL-0024_RawCellStats.parquet	h2o2_0_5_15	F2		MCF7	H2O2	15		main
+R0716A	250716_AV234001_A34_RawCellStats.parquet	a549_multistress	A1		A549	none	0		multistress
+R0716A	250716_AV234001_A34_RawCellStats.parquet	a549_multistress	A2		A549	none	0		multistress
+R0716A	250716_AV234001_A34_RawCellStats.parquet	a549_multistress	B1		A549	H2O2	15		multistress
+R0716A	250716_AV234001_A34_RawCellStats.parquet	a549_multistress	B2		A549	H2O2	5		multistress
+R0716A	250716_AV234001_A34_RawCellStats.parquet	a549_multistress	C1		A549	TNFa	15		multistress
+R0716A	250716_AV234001_A34_RawCellStats.parquet	a549_multistress	C2		A549	TNFa	5		multistress
+R0716A	250716_AV234001_A34_RawCellStats.parquet	a549_multistress	D1		A549	CdCl2	15		multistress
+R0716A	250716_AV234001_A34_RawCellStats.parquet	a549_multistress	D2		A549	CdCl2	5		multistress
+R0716A	250716_AV234001_A34_RawCellStats.parquet	a549_multistress	E1		A549	DTT	15		multistress
+R0716A	250716_AV234001_A34_RawCellStats.parquet	a549_multistress	E2		A549	DTT	5		multistress
+R0716A	250716_AV234001_A34_RawCellStats.parquet	a549_multistress	F1		A549	LPS	15		multistress
+R0716A	250716_AV234001_A34_RawCellStats.parquet	a549_multistress	F2		A549	LPS	5		multistress
+R0819A	20250819_AV234001_A35_RawCellStats.parquet	a549_multistress	A1		A549	none	0		multistress
+R0819A	20250819_AV234001_A35_RawCellStats.parquet	a549_multistress	A2		A549	none	0		multistress
+R0819A	20250819_AV234001_A35_RawCellStats.parquet	a549_multistress	B1		A549	H2O2	15		multistress
+R0819A	20250819_AV234001_A35_RawCellStats.parquet	a549_multistress	B2		A549	H2O2	5		multistress
+R0819A	20250819_AV234001_A35_RawCellStats.parquet	a549_multistress	C1		A549	TNFa	15		multistress
+R0819A	20250819_AV234001_A35_RawCellStats.parquet	a549_multistress	C2		A549	TNFa	5		multistress
+R0819A	20250819_AV234001_A35_RawCellStats.parquet	a549_multistress	D1		A549	CdCl2	15		multistress
+R0819A	20250819_AV234001_A35_RawCellStats.parquet	a549_multistress	D2		A549	CdCl2	5		multistress
+R0819A	20250819_AV234001_A35_RawCellStats.parquet	a549_multistress	E1		A549	DTT	15		multistress
+R0819A	20250819_AV234001_A35_RawCellStats.parquet	a549_multistress	E2		A549	DTT	5		multistress
+R0819A	20250819_AV234001_A35_RawCellStats.parquet	a549_multistress	F1		A549	LPS	15		multistress
+R0819A	20250819_AV234001_A35_RawCellStats.parquet	a549_multistress	F2		A549	LPS	5		multistress

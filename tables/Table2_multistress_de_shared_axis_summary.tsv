@@ -1,0 +1,2 @@
+n_responsive_targets	n_conditions	variance_explained_component1	variance_explained_component2	pairwise_r_min	pairwise_r_median	pairwise_r_max	residual_sd	fold_change_sd
+321	10	0.9855841025760732	0.005411140451707962	0.9434833407177722	0.9840303224050387	0.9959767862614044	0.029255847659399505	0.24352017805436704

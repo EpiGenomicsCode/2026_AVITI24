@@ -1,0 +1,115 @@
+diff --git a/Adversarial_Observation/Attacks.py b/Adversarial_Observation/Attacks.py
+old mode 100755
+new mode 100644
+diff --git a/Swarm_Observer/BirdParticle.py b/Swarm_Observer/BirdParticle.py
+old mode 100755
+new mode 100644
+index 173e03d..04acfb9
+--- a/Swarm_Observer/BirdParticle.py
++++ b/Swarm_Observer/BirdParticle.py
+@@ -2,7 +2,7 @@ import torch
+ import numpy as np
+ 
+ class BirdParticle:
+-    def __init__(self, position, w=1.0, c1=0.8, c2=0.2, name=None):
++    def __init__(self, position, target_class=0, w=1.0, c1=0.8, c2=0.2, name=None):
+         """
+         Initializes a particle.
+ 
+@@ -13,6 +13,8 @@ class BirdParticle:
+             c2 (float): The social weight.
+         """
+ 
++        self.target_class = target_class
++
+         self.position_i = position.clone().detach()
+         self.velocity_i = torch.rand(position.shape)  # velocity
+         # copy the current position to the best position
+@@ -39,15 +41,13 @@ class BirdParticle:
+             model (torch.nn.Module): The model to be used in the cost function.
+             
+         """
+-        self.cost_i = costFunc(model, self.position_i)
++        self.cost_i = costFunc(model, self.position_i, self.target_class)
+ 
+         # check to see if the current position is an individual best
+         # best has the highest confidence
+         if self.cost_i >= self.cost_best_i:
+             self.pos_best_i = self.position_i
+             self.cost_best_i = self.cost_i
+-
+-
+                     
+     def update_velocity(self, pos_best_g: list):
+         """
+@@ -61,15 +61,23 @@ class BirdParticle:
+ 
+         vel_cognitive = self.c1 * r1 * (self.pos_best_i - self.position_i)
+         vel_social = self.c2 * r2 * (pos_best_g - self.position_i)
+-        self.velocity_i = self.w * self.velocity_i + vel_cognitive + vel_social
+ 
++        # Restriction function from Clerc & Kennedy
++        phi = self.c1 + self.c2
++        if phi > 4:
++            chi = 2 / abs(2 - phi + math.sqrt(phi**2 - 4 * phi))
++        else:
++            chi = 1.0  # no constriction
++        self.velocity_i = chi * (self.w * self.velocity_i + vel_cognitive + vel_social)
++#        self.velocity_i = self.w * self.velocity_i + vel_cognitive + vel_social
+ 
+     def update_position(self):
+         """
+         Updates the particle position based on its velocity.-
+         """
+         # update position based on velocity
+-        self.position_i = self.position_i +  self.velocity_i
++        self.position_i = self.position_i + self.velocity_i
++        self.position_i = (self.position_i - torch.min(self.position_i)) / (torch.max(self.position_i) - torch.min(self.position_i))
+ 
+         # add current position to history
+         self.history.append(self.position_i)
+@@ -84,4 +92,4 @@ class BirdParticle:
+         Returns:
+             list: The history of the particle's positions.
+         """
+-        return self.history
+\ No newline at end of file
++        return self.history
+diff --git a/Swarm_Observer/Swarm.py b/Swarm_Observer/Swarm.py
+old mode 100755
+new mode 100644
+index e2e7fb8..f34f1aa
+--- a/Swarm_Observer/Swarm.py
++++ b/Swarm_Observer/Swarm.py
+@@ -1,10 +1,10 @@
+ import torch
+ import numpy as np
+-from Swarm_Observer.BirdParticle import BirdParticle
++from util.Adversarial_Observation.Swarm_Observer.BirdParticle import BirdParticle
+ import pandas as pd
+ 
+ class PSO:
+-    def __init__(self, starting_positions: torch.Tensor, cost_func: callable, model: torch.nn.Module,
++    def __init__(self, starting_positions: torch.Tensor, cost_func: callable, model: torch.nn.Module, target_class: int = 0,
+                  w: float = 1.0, c1: float = 0.8, c2: float = 0.2):
+         """
+         Initializes the Adversarial Particle Swarm Optimization algorithm.
+@@ -26,9 +26,10 @@ class PSO:
+         self.history = []
+         
+         for i in starting_positions:
+-            self.swarm.append(BirdParticle(i, w=w, c1=c1, c2=c2))
++            self.swarm.append(BirdParticle(i, target_class, w=w, c1=c1, c2=c2))
+         self.cost_func = cost_func
+         self.model = model
++        self.target_class = target_class
+         self.pos_best_g = self.swarm[0].position_i
+         self.cos_best_g = self.swarm[0].cost_i
+ 
+@@ -104,4 +105,4 @@ class PSO:
+         """
+         history = self.get_history()
+         history.to_csv(filename, index=False)
+-        
+\ No newline at end of file
++        

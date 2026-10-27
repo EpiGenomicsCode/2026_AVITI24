@@ -1,0 +1,2 @@
+cell_line	contrast	n_decreased	n_nuclear_decrease_larger	median_lfc_nuclear	median_lfc_cytoplasmic	wilcoxon_p
+A549	15_vs_0	58	40	-0.2983086996419426	-0.20913477544025055	0.00010326580093060964

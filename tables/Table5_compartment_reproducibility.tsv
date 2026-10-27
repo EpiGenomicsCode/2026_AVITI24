@@ -1,0 +1,21 @@
+cell_line	measure	n_targets	pearson_r
+A549	nuclear fraction, untreated	339	0.971319034728404
+A549	change in nuclear fraction, 5 vs 0 min	339	0.3517703478678357
+A549	change in whole-cell log2 CPM, 5 vs 0 min	339	0.7157126355514805
+A549	change in nuclear fraction, 15 vs 0 min	339	0.39884096415560794
+A549	change in whole-cell log2 CPM, 15 vs 0 min	339	0.3294215846473537
+HCT116	nuclear fraction, untreated	339	0.9721493538619759
+HCT116	change in nuclear fraction, 5 vs 0 min	339	0.3779329395650608
+HCT116	change in whole-cell log2 CPM, 5 vs 0 min	339	0.803611734030673
+HCT116	change in nuclear fraction, 15 vs 0 min	339	0.5054770653869421
+HCT116	change in whole-cell log2 CPM, 15 vs 0 min	339	0.5522935823585999
+HepG2	nuclear fraction, untreated	339	0.9885232765981754
+HepG2	change in nuclear fraction, 5 vs 0 min	339	0.5855807620083813
+HepG2	change in whole-cell log2 CPM, 5 vs 0 min	339	0.7039418533536322
+HepG2	change in nuclear fraction, 15 vs 0 min	339	0.43884786225228123
+HepG2	change in whole-cell log2 CPM, 15 vs 0 min	339	0.08877421440566777
+MCF7	nuclear fraction, untreated	339	0.9410077711310032
+MCF7	change in nuclear fraction, 5 vs 0 min	339	-0.32788582465499266
+MCF7	change in whole-cell log2 CPM, 5 vs 0 min	339	0.0018686203111280275
+MCF7	change in nuclear fraction, 15 vs 0 min	339	0.7555730107080402
+MCF7	change in whole-cell log2 CPM, 15 vs 0 min	339	0.8107897344877373

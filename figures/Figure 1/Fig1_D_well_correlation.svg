@@ -1,0 +1,428 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="250.006205pt" height="211.351213pt" viewBox="0 0 250.006205 211.351213" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.9.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 211.351213 
+L 250.006205 211.351213 
+L 250.006205 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 30.120979 197.680813 
+L 180.043233 197.680813 
+L 180.043233 20.272812 
+L 30.120979 20.272812 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#p7402cdadd1)">
+    <image xlink:href="data:image/png;base64,
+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" id="image4e2d37db7c" transform="scale(1 -1) translate(0 -150)" x="30.120979" y="-47.680813" width="150" height="150"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 30.120979 21.522165 
+L 42.6145 21.522165 
+L 42.6145 34.015686 
+L 30.120979 34.015686 
+z
+" style="fill: #eda100; stroke: #eda100; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 30.120979 35.265038 
+L 42.6145 35.265038 
+L 42.6145 47.758559 
+L 30.120979 47.758559 
+z
+" style="fill: #b4b3ad; stroke: #b4b3ad; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 42.6145 21.522165 
+L 55.108022 21.522165 
+L 55.108022 34.015686 
+L 42.6145 34.015686 
+z
+" style="fill: #eda100; stroke: #eda100; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 42.6145 35.265038 
+L 55.108022 35.265038 
+L 55.108022 47.758559 
+L 42.6145 47.758559 
+z
+" style="fill: #8f8e88; stroke: #8f8e88; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 55.108022 21.522165 
+L 67.601543 21.522165 
+L 67.601543 34.015686 
+L 55.108022 34.015686 
+z
+" style="fill: #2a78d6; stroke: #2a78d6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 55.108022 35.265038 
+L 67.601543 35.265038 
+L 67.601543 47.758559 
+L 55.108022 47.758559 
+z
+" style="fill: #b4b3ad; stroke: #b4b3ad; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 67.601543 21.522165 
+L 80.095064 21.522165 
+L 80.095064 34.015686 
+L 67.601543 34.015686 
+z
+" style="fill: #2a78d6; stroke: #2a78d6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 67.601543 35.265038 
+L 80.095064 35.265038 
+L 80.095064 47.758559 
+L 67.601543 47.758559 
+z
+" style="fill: #8f8e88; stroke: #8f8e88; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 80.095064 21.522165 
+L 92.588585 21.522165 
+L 92.588585 34.015686 
+L 80.095064 34.015686 
+z
+" style="fill: #2a78d6; stroke: #2a78d6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 80.095064 35.265038 
+L 92.588585 35.265038 
+L 92.588585 47.758559 
+L 80.095064 47.758559 
+z
+" style="fill: #262624; stroke: #262624; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 92.588585 21.522165 
+L 105.082106 21.522165 
+L 105.082106 34.015686 
+L 92.588585 34.015686 
+z
+" style="fill: #2a78d6; stroke: #2a78d6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 92.588585 35.265038 
+L 105.082106 35.265038 
+L 105.082106 47.758559 
+L 92.588585 47.758559 
+z
+" style="fill: #262624; stroke: #262624; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 105.082106 21.522165 
+L 117.575627 21.522165 
+L 117.575627 34.015686 
+L 105.082106 34.015686 
+z
+" style="fill: #2a78d6; stroke: #2a78d6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 105.082106 35.265038 
+L 117.575627 35.265038 
+L 117.575627 47.758559 
+L 105.082106 47.758559 
+z
+" style="fill: #5c5b57; stroke: #5c5b57; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 117.575627 21.522165 
+L 130.069148 21.522165 
+L 130.069148 34.015686 
+L 117.575627 34.015686 
+z
+" style="fill: #2a78d6; stroke: #2a78d6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 117.575627 35.265038 
+L 130.069148 35.265038 
+L 130.069148 47.758559 
+L 117.575627 47.758559 
+z
+" style="fill: #5c5b57; stroke: #5c5b57; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 130.069148 21.522165 
+L 142.562669 21.522165 
+L 142.562669 34.015686 
+L 130.069148 34.015686 
+z
+" style="fill: #008300; stroke: #008300; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 130.069148 35.265038 
+L 142.562669 35.265038 
+L 142.562669 47.758559 
+L 130.069148 47.758559 
+z
+" style="fill: #b4b3ad; stroke: #b4b3ad; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 142.562669 21.522165 
+L 155.056191 21.522165 
+L 155.056191 34.015686 
+L 142.562669 34.015686 
+z
+" style="fill: #008300; stroke: #008300; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 142.562669 35.265038 
+L 155.056191 35.265038 
+L 155.056191 47.758559 
+L 142.562669 47.758559 
+z
+" style="fill: #8f8e88; stroke: #8f8e88; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 155.056191 21.522165 
+L 167.549712 21.522165 
+L 167.549712 34.015686 
+L 155.056191 34.015686 
+z
+" style="fill: #b8327f; stroke: #b8327f; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 155.056191 35.265038 
+L 167.549712 35.265038 
+L 167.549712 47.758559 
+L 155.056191 47.758559 
+z
+" style="fill: #b4b3ad; stroke: #b4b3ad; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 167.549712 21.522165 
+L 180.043233 21.522165 
+L 180.043233 34.015686 
+L 167.549712 34.015686 
+z
+" style="fill: #b8327f; stroke: #b8327f; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_26">
+    <path d="M 167.549712 35.265038 
+L 180.043233 35.265038 
+L 180.043233 47.758559 
+L 167.549712 47.758559 
+z
+" style="fill: #8f8e88; stroke: #8f8e88; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_1"/>
+   <g id="matplotlib.axis_2"/>
+   <g id="patch_27">
+    <path d="M 30.120979 197.680813 
+L 30.120979 20.272812 
+" style="fill: none; stroke: #52514e; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_28">
+    <path d="M 30.120979 197.680813 
+L 180.043233 197.680813 
+" style="fill: none; stroke: #52514e; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #0b0b0b; font: 5px 'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: end" x="23.874219" y="29.061894" transform="rotate(-0 23.874219 29.061894)">cell line</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #0b0b0b; font: 5px 'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: end" x="23.874219" y="42.804767" transform="rotate(-0 23.874219 42.804767)">run</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #0b0b0b; font: 700 7px 'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: start" x="30.120979" y="12.272812" transform="rotate(-0 30.120979 12.272812)">RNA profiles of untreated wells (n = 12, 4 runs)</text>
+   </g>
+   <g id="axes_2">
+    <g id="patch_29">
+     <path d="M 183.041678 100.106412 
+L 186.789734 100.106412 
+L 186.789734 29.143212 
+L 183.041678 29.143212 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAA8AAAEnCAYAAAB2XhmlAAAA+klEQVR4nO2Y0Q3EMAjFoJf1bv9lru3NEJBaWZh/CwW/8EFGfO8o1oo4qmysiA8TfunN9bbdzlxYVU/C45ZB1/O4galqDOzqfRImxvNVVcSBQRM29EsS4zlUFXEZcFURp92CM/MuH1l6ntcSfgxW1QxYzxhYVTNgPWNgVc2A9YyBVTUD1jMGVtVm5XnWjyzriKvcuXmJ+/2EEbCeMbCqZsB6xsCqmgHrGQOragasZwysKgysqs3KO7N8ockron7eqR93up47nYU3S1WPwmcHLn/m0DMI7ql6LWHQaVM9M9eQqjjwwJCM9MwMiao4cCckPc/MNQSF/ZKb9QcjH8uz/6QZPwAAAABJRU5ErkJggg==" id="imagef09e91cebd" transform="scale(1 -1) translate(0 -70.8)" x="183.12" y="-29.04" width="3.6" height="70.8"/>
+    <g id="matplotlib.axis_3"/>
+    <g id="matplotlib.axis_4">
+     <g id="ytick_1">
+      <g id="line2d_1">
+       <defs>
+        <path id="mee2988a785" d="M 0 0 
+L 3.5 0 
+" style="stroke: #52514e; stroke-width: 0.6"/>
+       </defs>
+       <g>
+        <use xlink:href="#mee2988a785" x="186.789734" y="84.293104" style="fill: #52514e; stroke: #52514e; stroke-width: 0.6"/>
+       </g>
+      </g>
+      <g id="text_4">
+       <text style="fill: #52514e; font: 5px 'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: start" x="193.789734" y="86.104823" transform="rotate(-0 193.789734 86.104823)">0.85</text>
+      </g>
+     </g>
+     <g id="ytick_2">
+      <g id="line2d_2">
+       <g>
+        <use xlink:href="#mee2988a785" x="186.789734" y="65.909807" style="fill: #52514e; stroke: #52514e; stroke-width: 0.6"/>
+       </g>
+      </g>
+      <g id="text_5">
+       <text style="fill: #52514e; font: 5px 'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: start" x="193.789734" y="67.721526" transform="rotate(-0 193.789734 67.721526)">0.90</text>
+      </g>
+     </g>
+     <g id="ytick_3">
+      <g id="line2d_3">
+       <g>
+        <use xlink:href="#mee2988a785" x="186.789734" y="47.52651" style="fill: #52514e; stroke: #52514e; stroke-width: 0.6"/>
+       </g>
+      </g>
+      <g id="text_6">
+       <text style="fill: #52514e; font: 5px 'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: start" x="193.789734" y="49.338229" transform="rotate(-0 193.789734 49.338229)">0.95</text>
+      </g>
+     </g>
+     <g id="ytick_4">
+      <g id="line2d_4">
+       <g>
+        <use xlink:href="#mee2988a785" x="186.789734" y="29.143212" style="fill: #52514e; stroke: #52514e; stroke-width: 0.6"/>
+       </g>
+      </g>
+      <g id="text_7">
+       <text style="fill: #52514e; font: 5px 'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: start" x="193.789734" y="30.954931" transform="rotate(-0 193.789734 30.954931)">1.00</text>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="fill: #0b0b0b; font: 5px 'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: middle" x="211.14364" y="64.624812" transform="rotate(-90 211.14364 64.624812)">Pearson r (log₂ CPM)</text>
+     </g>
+    </g>
+    <g id="LineCollection_1"/>
+    <g id="patch_30">
+     <path d="M 183.041678 100.106412 
+L 184.915706 100.106412 
+L 186.789734 100.106412 
+L 186.789734 29.143212 
+L 184.915706 29.143212 
+L 183.041678 29.143212 
+L 183.041678 100.106412 
+z
+" style="fill: none; stroke: #52514e; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+    </g>
+   </g>
+   <g id="legend_1">
+    <g id="patch_31">
+     <path d="M 185.862455 180.611713 
+L 190.662455 180.611713 
+L 190.662455 177.251712 
+L 185.862455 177.251712 
+z
+" style="fill: #2a78d6; stroke: #2a78d6; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_9">
+     <text style="fill: #0b0b0b; font: 4.8px 'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: start" x="194.502455" y="180.611713" transform="rotate(-0 194.502455 180.611713)">A549</text>
+    </g>
+    <g id="patch_32">
+     <path d="M 185.862455 187.486212 
+L 190.662455 187.486212 
+L 190.662455 184.126212 
+L 185.862455 184.126212 
+z
+" style="fill: #eda100; stroke: #eda100; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_10">
+     <text style="fill: #0b0b0b; font: 4.8px 'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: start" x="194.502455" y="187.486212" transform="rotate(-0 194.502455 187.486212)">HCT116</text>
+    </g>
+    <g id="patch_33">
+     <path d="M 185.862455 194.360713 
+L 190.662455 194.360713 
+L 190.662455 191.000712 
+L 185.862455 191.000712 
+z
+" style="fill: #008300; stroke: #008300; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_11">
+     <text style="fill: #0b0b0b; font: 4.8px 'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: start" x="194.502455" y="194.360713" transform="rotate(-0 194.502455 194.360713)">HepG2</text>
+    </g>
+    <g id="patch_34">
+     <path d="M 185.862455 201.235212 
+L 190.662455 201.235212 
+L 190.662455 197.875212 
+L 185.862455 197.875212 
+z
+" style="fill: #b8327f; stroke: #b8327f; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_12">
+     <text style="fill: #0b0b0b; font: 4.8px 'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: start" x="194.502455" y="201.235212" transform="rotate(-0 194.502455 201.235212)">MCF7</text>
+    </g>
+    <g id="patch_35">
+     <path d="M 214.900955 180.611713 
+L 219.700955 180.611713 
+L 219.700955 177.251712 
+L 214.900955 177.251712 
+z
+" style="fill: #b4b3ad; stroke: #b4b3ad; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_13">
+     <text style="fill: #0b0b0b; font: 4.8px 'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: start" x="223.540955" y="180.611713" transform="rotate(-0 223.540955 180.611713)">R0418</text>
+    </g>
+    <g id="patch_36">
+     <path d="M 214.900955 187.486212 
+L 219.700955 187.486212 
+L 219.700955 184.126212 
+L 214.900955 184.126212 
+z
+" style="fill: #8f8e88; stroke: #8f8e88; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_14">
+     <text style="fill: #0b0b0b; font: 4.8px 'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: start" x="223.540955" y="187.486212" transform="rotate(-0 223.540955 187.486212)">R0421</text>
+    </g>
+    <g id="patch_37">
+     <path d="M 214.900955 194.360713 
+L 219.700955 194.360713 
+L 219.700955 191.000712 
+L 214.900955 191.000712 
+z
+" style="fill: #5c5b57; stroke: #5c5b57; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_15">
+     <text style="fill: #0b0b0b; font: 4.8px 'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: start" x="223.540955" y="194.360713" transform="rotate(-0 223.540955 194.360713)">R0716A</text>
+    </g>
+    <g id="patch_38">
+     <path d="M 214.900955 201.235212 
+L 219.700955 201.235212 
+L 219.700955 197.875212 
+L 214.900955 197.875212 
+z
+" style="fill: #262624; stroke: #262624; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_16">
+     <text style="fill: #0b0b0b; font: 4.8px 'Arial', 'Liberation Sans', 'DejaVu Sans', sans-serif; text-anchor: start" x="223.540955" y="201.235212" transform="rotate(-0 223.540955 201.235212)">R0819A</text>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p7402cdadd1">
+   <rect x="30.120979" y="20.272812" width="149.922254" height="177.408"/>
+  </clipPath>
+ </defs>
+</svg>

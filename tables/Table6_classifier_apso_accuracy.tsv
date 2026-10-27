@@ -1,0 +1,13 @@
+task	model	acc
+Cell line random split	CNN	0.986960690316395
+Cell line random split	logreg	0.9918504314477469
+Cell line random split	xgboost	0.9951581975071908
+Cell line held-out run	CNN	0.9167000162322219
+Cell line held-out run	logreg	0.9714793012828369
+Cell line held-out run	xgboost	0.9773081895647298
+Line × time random split	CNN	0.7189895364399562
+Line × time random split	logreg	0.6935606521474632
+Line × time random split	xgboost	0.7480076651660786
+Line × time held-out run	CNN	0.469422527830497
+Line × time held-out run	logreg	0.4596857302506533
+Line × time held-out run	xgboost	0.4634582847249404

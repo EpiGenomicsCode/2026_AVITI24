@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 224.24 533.21" width="224.24pt" height="533.21pt">
+<rect width="100%" height="100%" fill="#fff"/>
+<path d="M45.6,6.0c-.61,1.92-2.3,3.22-4.26,3.34-2.07.08-4.6-4.06-5.25-6.1.15.54,1.15,5.1.27,7.05-1.19,2.61-3.76,3.34-4.14,3.45,2.49-.54,4.91.77,5.67,2.88.58,1.61-3.8,4.87-5.1,6.21.38-.31,6.52-3.45,9.51-2.95,1.65.27,2.8,1.11,3.3,1.57-.15-.54-.58-2.34.35-4.29,1.19-2.61,5.87-4.06,6.25-4.18-.35-.08-4.72.19-6.06-1.96-1.46-2.34-.65-4.72-.54-5.06h0v.04Z" fill="#c9e7f5" stroke="#5bb8e2" stroke-miterlimit="10"/>
+<ellipse cx="42.00" cy="15.8" rx="3.07" ry="1.84" fill="#5bb8e2" transform="rotate(-15 42.00 15.8)"/>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-size:7.43px;text-anchor:middle" x="42.00" y="32.00">A549</text>
+<path d="M97.6,6.0c-.61,1.92-2.3,3.22-4.26,3.34-2.07.08-4.6-4.06-5.25-6.1.15.54,1.15,5.1.27,7.05-1.19,2.61-3.76,3.34-4.14,3.45,2.49-.54,4.91.77,5.67,2.88.58,1.61-3.8,4.87-5.1,6.21.38-.31,6.52-3.45,9.51-2.95,1.65.27,2.8,1.11,3.3,1.57-.15-.54-.58-2.34.35-4.29,1.19-2.61,5.87-4.06,6.25-4.18-.35-.08-4.72.19-6.06-1.96-1.46-2.34-.65-4.72-.54-5.06h0v.04Z" fill="#fae6db" stroke="#f1b290" stroke-miterlimit="10"/>
+<ellipse cx="94.00" cy="15.8" rx="3.07" ry="1.84" fill="#f1b290" transform="rotate(-15 94.00 15.8)"/>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-size:7.43px;text-anchor:middle" x="94.00" y="32.00">HCT116</text>
+<path d="M149.6,6.0c-.61,1.92-2.3,3.22-4.26,3.34-2.07.08-4.6-4.06-5.25-6.1.15.54,1.15,5.1.27,7.05-1.19,2.61-3.76,3.34-4.14,3.45,2.49-.54,4.91.77,5.67,2.88.58,1.61-3.8,4.87-5.1,6.21.38-.31,6.52-3.45,9.51-2.95,1.65.27,2.8,1.11,3.3,1.57-.15-.54-.58-2.34.35-4.29,1.19-2.61,5.87-4.06,6.25-4.18-.35-.08-4.72.19-6.06-1.96-1.46-2.34-.65-4.72-.54-5.06h0v.04Z" fill="#c9f3ce" stroke="#5ddb6c" stroke-miterlimit="10"/>
+<ellipse cx="146.00" cy="15.8" rx="3.07" ry="1.84" fill="#5ddb6c" transform="rotate(-15 146.00 15.8)"/>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-size:7.43px;text-anchor:middle" x="146.00" y="32.00">HepG2</text>
+<path d="M201.6,6.0c-.61,1.92-2.3,3.22-4.26,3.34-2.07.08-4.6-4.06-5.25-6.1.15.54,1.15,5.1.27,7.05-1.19,2.61-3.76,3.34-4.14,3.45,2.49-.54,4.91.77,5.67,2.88.58,1.61-3.8,4.87-5.1,6.21.38-.31,6.52-3.45,9.51-2.95,1.65.27,2.8,1.11,3.3,1.57-.15-.54-.58-2.34.35-4.29,1.19-2.61,5.87-4.06,6.25-4.18-.35-.08-4.72.19-6.06-1.96-1.46-2.34-.65-4.72-.54-5.06h0v.04Z" fill="#f2d3ef" stroke="#db76d0" stroke-miterlimit="10"/>
+<ellipse cx="198.00" cy="15.8" rx="3.07" ry="1.84" fill="#db76d0" transform="rotate(-15 198.00 15.8)"/>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-size:7.43px;text-anchor:middle" x="198.00" y="32.00">MCF7</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:7px;text-anchor:start" x="6.00" y="48.00">R0927</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-size:6.5px;text-anchor:start" x="38.00" y="48.00">H₂O₂ 0 and 30 min; co-culture; panel release 1</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-size:6.5px;text-anchor:middle" x="31.42" y="59.00">A</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-size:6.5px;text-anchor:middle" x="66.10" y="59.00">B</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-size:6.5px;text-anchor:middle" x="100.78" y="59.00">C</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-size:6.5px;text-anchor:middle" x="135.46" y="59.00">D</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-size:6.5px;text-anchor:middle" x="170.14" y="59.00">E</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-size:6.5px;text-anchor:middle" x="204.82" y="59.00">F</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-size:6.5px;text-anchor:middle" x="10.00" y="80.92">1</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-size:6.5px;text-anchor:middle" x="10.00" y="116.29">2</text>
+<rect x="16.00" y="63.00" width="30.84" height="30.84" fill="#5bb8e2" stroke="#000" stroke-miterlimit="10"/>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="31.42" y="77.02">A549</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="31.42" y="84.22">0 min</text>
+<rect x="50.68" y="63.00" width="30.84" height="30.84" fill="#f1b290" stroke="#000" stroke-miterlimit="10"/>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="66.10" y="77.02">HCT116</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="66.10" y="84.22">0 min</text>
+<rect x="85.36" y="63.00" width="30.84" height="30.84" fill="#5ddb6c" stroke="#000" stroke-miterlimit="10"/>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="100.78" y="77.02">HepG2</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="100.78" y="84.22">0 min</text>
+<rect x="120.04" y="63.00" width="30.84" height="30.84" fill="#db76d0" stroke="#000" stroke-miterlimit="10"/>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="135.46" y="77.02">MCF7</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="135.46" y="84.22">0 min</text>
+<rect x="154.72" y="63.00" width="30.84" height="30.84" fill="#eecd3e" stroke="#000" stroke-miterlimit="10"/>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="170.14" y="77.02">Mix-2</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="170.14" y="84.22">0 min</text>
+<rect x="189.40" y="63.00" width="30.84" height="30.84" fill="#7f7f7f" stroke="#000" stroke-miterlimit="10"/>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="204.82" y="77.02">Mix-3</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="204.82" y="84.22">0 min</text>
+<rect x="16.00" y="98.37" width="30.84" height="30.84" fill="#eaf6ff" stroke="#000" stroke-miterlimit="10"/>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="31.42" y="112.39">A549</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="31.42" y="119.59">30 min</text>
+<rect x="50.68" y="98.37" width="30.84" height="30.84" fill="#fff3ea" stroke="#000" stroke-miterlimit="10"/>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="66.10" y="112.39">HCT116</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="66.10" y="119.59">30 min</text>
+<rect x="85.36" y="98.37" width="30.84" height="30.84" fill="#f2ffeb" stroke="#000" stroke-miterlimit="10"/>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="100.78" y="112.39">HepG2</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="100.78" y="119.59">30 min</text>
+<rect x="120.04" y="98.37" width="30.84" height="30.84" fill="#ffefff" stroke="#000" stroke-miterlimit="10"/>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="135.46" y="112.39">MCF7</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="135.46" y="119.59">30 min</text>
+<rect x="154.72" y="98.37" width="30.84" height="30.84" fill="#fcf9f0" stroke="#000" stroke-miterlimit="10"/>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="170.14" y="112.39">Mix-2</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="170.14" y="119.59">30 min</text>
+<rect x="189.40" y="98.37" width="30.84" height="30.84" fill="#f3f3f3" stroke="#000" stroke-miterlimit="10"/>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="204.82" y="112.39">Mix-3</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="204.82" y="119.59">30 min</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:7px;text-anchor:start" x="6.00" y="148.00">R0418</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-size:6.5px;text-anchor:start" x="38.00" y="148.00">H₂O₂ 0, 5 and 15 min</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-size:6.5px;text-anchor:middle" x="31.42" y="159.00">A</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-size:6.5px;text-anchor:middle" x="66.10" y="159.00">B</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-size:6.5px;text-anchor:middle" x="100.78" y="159.00">C</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-size:6.5px;text-anchor:middle" x="135.46" y="159.00">D</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-size:6.5px;text-anchor:middle" x="170.14" y="159.00">E</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-size:6.5px;text-anchor:middle" x="204.82" y="159.00">F</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-size:6.5px;text-anchor:middle" x="10.00" y="180.92">1</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-size:6.5px;text-anchor:middle" x="10.00" y="216.29">2</text>
+<rect x="16.00" y="163.00" width="30.84" height="30.84" fill="#5bb8e2" stroke="#000" stroke-miterlimit="10"/>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="31.42" y="177.02">A549</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="31.42" y="184.22">0 min</text>
+<rect x="50.68" y="163.00" width="30.84" height="30.84" fill="#f1b290" stroke="#000" stroke-miterlimit="10"/>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="66.10" y="177.02">HCT116</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="66.10" y="184.22">0 min</text>
+<rect x="85.36" y="163.00" width="30.84" height="30.84" fill="#91d0eb" stroke="#000" stroke-miterlimit="10"/>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="100.78" y="177.02">A549</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="100.78" y="184.22">5 min</text>
+<rect x="120.04" y="163.00" width="30.84" height="30.84" fill="#f5ccb6" stroke="#000" stroke-miterlimit="10"/>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="135.46" y="177.02">HCT116</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="135.46" y="184.22">5 min</text>
+<rect x="154.72" y="163.00" width="30.84" height="30.84" fill="#c9e7f5" stroke="#000" stroke-miterlimit="10"/>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="170.14" y="177.02">A549</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="170.14" y="184.22">15 min</text>
+<rect x="189.40" y="163.00" width="30.84" height="30.84" fill="#fae6db" stroke="#000" stroke-miterlimit="10"/>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="204.82" y="177.02">HCT116</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="204.82" y="184.22">15 min</text>
+<rect x="16.00" y="198.37" width="30.84" height="30.84" fill="#5ddb6c" stroke="#000" stroke-miterlimit="10"/>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="31.42" y="212.39">HepG2</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="31.42" y="219.59">0 min</text>
+<rect x="50.68" y="198.37" width="30.84" height="30.84" fill="#db76d0" stroke="#000" stroke-miterlimit="10"/>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="66.10" y="212.39">MCF7</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="66.10" y="219.59">0 min</text>
+<rect x="85.36" y="198.37" width="30.84" height="30.84" fill="#92e79e" stroke="#000" stroke-miterlimit="10"/>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="100.78" y="212.39">HepG2</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="100.78" y="219.59">5 min</text>
+<rect x="120.04" y="198.37" width="30.84" height="30.84" fill="#e7a5df" stroke="#000" stroke-miterlimit="10"/>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="135.46" y="212.39">MCF7</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="135.46" y="219.59">5 min</text>
+<rect x="154.72" y="198.37" width="30.84" height="30.84" fill="#c9f3ce" stroke="#000" stroke-miterlimit="10"/>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="170.14" y="212.39">HepG2</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="170.14" y="219.59">15 min</text>
+<rect x="189.40" y="198.37" width="30.84" height="30.84" fill="#f2d3ef" stroke="#000" stroke-miterlimit="10"/>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="204.82" y="212.39">MCF7</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="204.82" y="219.59">15 min</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:7px;text-anchor:start" x="6.00" y="248.00">R0421</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-size:6.5px;text-anchor:start" x="38.00" y="248.00">H₂O₂ 0, 5 and 15 min; replicate of R0418</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-size:6.5px;text-anchor:middle" x="31.42" y="259.00">A</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-size:6.5px;text-anchor:middle" x="66.10" y="259.00">B</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-size:6.5px;text-anchor:middle" x="100.78" y="259.00">C</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-size:6.5px;text-anchor:middle" x="135.46" y="259.00">D</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-size:6.5px;text-anchor:middle" x="170.14" y="259.00">E</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-size:6.5px;text-anchor:middle" x="204.82" y="259.00">F</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-size:6.5px;text-anchor:middle" x="10.00" y="280.92">1</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-size:6.5px;text-anchor:middle" x="10.00" y="316.29">2</text>
+<rect x="16.00" y="263.00" width="30.84" height="30.84" fill="#5bb8e2" stroke="#000" stroke-miterlimit="10"/>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="31.42" y="277.02">A549</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="31.42" y="284.22">0 min</text>
+<rect x="50.68" y="263.00" width="30.84" height="30.84" fill="#f1b290" stroke="#000" stroke-miterlimit="10"/>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="66.10" y="277.02">HCT116</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="66.10" y="284.22">0 min</text>
+<rect x="85.36" y="263.00" width="30.84" height="30.84" fill="#91d0eb" stroke="#000" stroke-miterlimit="10"/>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="100.78" y="277.02">A549</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="100.78" y="284.22">5 min</text>
+<rect x="120.04" y="263.00" width="30.84" height="30.84" fill="#f5ccb6" stroke="#000" stroke-miterlimit="10"/>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="135.46" y="277.02">HCT116</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="135.46" y="284.22">5 min</text>
+<rect x="154.72" y="263.00" width="30.84" height="30.84" fill="#c9e7f5" stroke="#000" stroke-miterlimit="10"/>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="170.14" y="277.02">A549</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="170.14" y="284.22">15 min</text>
+<rect x="189.40" y="263.00" width="30.84" height="30.84" fill="#fae6db" stroke="#000" stroke-miterlimit="10"/>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="204.82" y="277.02">HCT116</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="204.82" y="284.22">15 min</text>
+<rect x="16.00" y="298.37" width="30.84" height="30.84" fill="#5ddb6c" stroke="#000" stroke-miterlimit="10"/>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="31.42" y="312.39">HepG2</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="31.42" y="319.59">0 min</text>
+<rect x="50.68" y="298.37" width="30.84" height="30.84" fill="#db76d0" stroke="#000" stroke-miterlimit="10"/>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="66.10" y="312.39">MCF7</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="66.10" y="319.59">0 min</text>
+<rect x="85.36" y="298.37" width="30.84" height="30.84" fill="#92e79e" stroke="#000" stroke-miterlimit="10"/>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="100.78" y="312.39">HepG2</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="100.78" y="319.59">5 min</text>
+<rect x="120.04" y="298.37" width="30.84" height="30.84" fill="#e7a5df" stroke="#000" stroke-miterlimit="10"/>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="135.46" y="312.39">MCF7</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="135.46" y="319.59">5 min</text>
+<rect x="154.72" y="298.37" width="30.84" height="30.84" fill="#c9f3ce" stroke="#000" stroke-miterlimit="10"/>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="170.14" y="312.39">HepG2</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="170.14" y="319.59">15 min</text>
+<rect x="189.40" y="298.37" width="30.84" height="30.84" fill="#f2d3ef" stroke="#000" stroke-miterlimit="10"/>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="204.82" y="312.39">MCF7</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="204.82" y="319.59">15 min</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:7px;text-anchor:start" x="6.00" y="348.00">R0716A</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-size:6.5px;text-anchor:start" x="38.00" y="348.00">A549, five stressors, 5 and 15 min</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-size:6.5px;text-anchor:middle" x="31.42" y="359.00">A</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-size:6.5px;text-anchor:middle" x="66.10" y="359.00">B</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-size:6.5px;text-anchor:middle" x="100.78" y="359.00">C</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-size:6.5px;text-anchor:middle" x="135.46" y="359.00">D</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-size:6.5px;text-anchor:middle" x="170.14" y="359.00">E</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-size:6.5px;text-anchor:middle" x="204.82" y="359.00">F</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-size:6.5px;text-anchor:middle" x="10.00" y="380.92">1</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-size:6.5px;text-anchor:middle" x="10.00" y="416.29">2</text>
+<rect x="16.00" y="363.00" width="30.84" height="30.84" fill="#5bb8e2" stroke="#000" stroke-miterlimit="10"/>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="31.42" y="380.42">Mock</text>
+<rect x="16.00" y="398.37" width="30.84" height="30.84" fill="#5bb8e2" stroke="#000" stroke-miterlimit="10"/>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="31.42" y="415.79">Mock</text>
+<rect x="50.68" y="363.00" width="30.84" height="30.84" fill="#c9e7f5" stroke="#000" stroke-miterlimit="10"/>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="66.10" y="377.02">H₂O₂</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="66.10" y="384.22">15 min</text>
+<rect x="50.68" y="398.37" width="30.84" height="30.84" fill="#91d0eb" stroke="#000" stroke-miterlimit="10"/>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="66.10" y="412.39">H₂O₂</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="66.10" y="419.59">5 min</text>
+<rect x="85.36" y="363.00" width="30.84" height="30.84" fill="#c9e7f5" stroke="#000" stroke-miterlimit="10"/>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="100.78" y="377.02">TNF-α</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="100.78" y="384.22">15 min</text>
+<rect x="85.36" y="398.37" width="30.84" height="30.84" fill="#91d0eb" stroke="#000" stroke-miterlimit="10"/>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="100.78" y="412.39">TNF-α</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="100.78" y="419.59">5 min</text>
+<rect x="120.04" y="363.00" width="30.84" height="30.84" fill="#c9e7f5" stroke="#000" stroke-miterlimit="10"/>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="135.46" y="377.02">CdCl₂</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="135.46" y="384.22">15 min</text>
+<rect x="120.04" y="398.37" width="30.84" height="30.84" fill="#91d0eb" stroke="#000" stroke-miterlimit="10"/>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="135.46" y="412.39">CdCl₂</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="135.46" y="419.59">5 min</text>
+<rect x="154.72" y="363.00" width="30.84" height="30.84" fill="#c9e7f5" stroke="#000" stroke-miterlimit="10"/>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="170.14" y="377.02">DTT</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="170.14" y="384.22">15 min</text>
+<rect x="154.72" y="398.37" width="30.84" height="30.84" fill="#91d0eb" stroke="#000" stroke-miterlimit="10"/>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="170.14" y="412.39">DTT</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="170.14" y="419.59">5 min</text>
+<rect x="189.40" y="363.00" width="30.84" height="30.84" fill="#c9e7f5" stroke="#000" stroke-miterlimit="10"/>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="204.82" y="377.02">LPS</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="204.82" y="384.22">15 min</text>
+<rect x="189.40" y="398.37" width="30.84" height="30.84" fill="#91d0eb" stroke="#000" stroke-miterlimit="10"/>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="204.82" y="412.39">LPS</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="204.82" y="419.59">5 min</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:7px;text-anchor:start" x="6.00" y="448.00">R0819A</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-size:6.5px;text-anchor:start" x="38.00" y="448.00">A549, five stressors; replicate of R0716A</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-size:6.5px;text-anchor:middle" x="31.42" y="459.00">A</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-size:6.5px;text-anchor:middle" x="66.10" y="459.00">B</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-size:6.5px;text-anchor:middle" x="100.78" y="459.00">C</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-size:6.5px;text-anchor:middle" x="135.46" y="459.00">D</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-size:6.5px;text-anchor:middle" x="170.14" y="459.00">E</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-size:6.5px;text-anchor:middle" x="204.82" y="459.00">F</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-size:6.5px;text-anchor:middle" x="10.00" y="480.92">1</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-size:6.5px;text-anchor:middle" x="10.00" y="516.29">2</text>
+<rect x="16.00" y="463.00" width="30.84" height="30.84" fill="#5bb8e2" stroke="#000" stroke-miterlimit="10"/>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="31.42" y="480.42">Mock</text>
+<rect x="16.00" y="498.37" width="30.84" height="30.84" fill="#5bb8e2" stroke="#000" stroke-miterlimit="10"/>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="31.42" y="515.79">Mock</text>
+<rect x="50.68" y="463.00" width="30.84" height="30.84" fill="#c9e7f5" stroke="#000" stroke-miterlimit="10"/>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="66.10" y="477.02">H₂O₂</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="66.10" y="484.22">15 min</text>
+<rect x="50.68" y="498.37" width="30.84" height="30.84" fill="#91d0eb" stroke="#000" stroke-miterlimit="10"/>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="66.10" y="512.39">H₂O₂</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="66.10" y="519.59">5 min</text>
+<rect x="85.36" y="463.00" width="30.84" height="30.84" fill="#c9e7f5" stroke="#000" stroke-miterlimit="10"/>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="100.78" y="477.02">TNF-α</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="100.78" y="484.22">15 min</text>
+<rect x="85.36" y="498.37" width="30.84" height="30.84" fill="#91d0eb" stroke="#000" stroke-miterlimit="10"/>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="100.78" y="512.39">TNF-α</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="100.78" y="519.59">5 min</text>
+<rect x="120.04" y="463.00" width="30.84" height="30.84" fill="#c9e7f5" stroke="#000" stroke-miterlimit="10"/>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="135.46" y="477.02">CdCl₂</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="135.46" y="484.22">15 min</text>
+<rect x="120.04" y="498.37" width="30.84" height="30.84" fill="#91d0eb" stroke="#000" stroke-miterlimit="10"/>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="135.46" y="512.39">CdCl₂</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="135.46" y="519.59">5 min</text>
+<rect x="154.72" y="463.00" width="30.84" height="30.84" fill="#c9e7f5" stroke="#000" stroke-miterlimit="10"/>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="170.14" y="477.02">DTT</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="170.14" y="484.22">15 min</text>
+<rect x="154.72" y="498.37" width="30.84" height="30.84" fill="#91d0eb" stroke="#000" stroke-miterlimit="10"/>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="170.14" y="512.39">DTT</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="170.14" y="519.59">5 min</text>
+<rect x="189.40" y="463.00" width="30.84" height="30.84" fill="#c9e7f5" stroke="#000" stroke-miterlimit="10"/>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="204.82" y="477.02">LPS</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="204.82" y="484.22">15 min</text>
+<rect x="189.40" y="498.37" width="30.84" height="30.84" fill="#91d0eb" stroke="#000" stroke-miterlimit="10"/>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="204.82" y="512.39">LPS</text>
+<text style="font-family:Arial,'Liberation Sans',Helvetica,sans-serif;font-weight:700;font-size:6px;text-anchor:middle" x="204.82" y="519.59">5 min</text>
+</svg>

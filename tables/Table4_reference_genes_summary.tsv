@@ -1,0 +1,24 @@
+item	value
+reference genes (S + G2/M)	93
+periodic transcripts	106
+periodic transcripts that are reference genes	86
+periodic transcripts that are not reference genes	20
+reference genes that are not periodic	7
+periodic protein features	0
+reference genes responsive at 15 min in at least one line	20
+strongest periodic protein feature, A549	phosY15-CDK2.B01 eta2=0.027 peak=0.625
+strongest periodic protein feature, HCT116	phosY15-CDK2.B01 eta2=0.031 peak=0.625
+strongest periodic protein feature, HepG2	phosY15-CDK2.B01 eta2=0.019 peak=0.625
+strongest periodic protein feature, MCF7	phosS467-Smad2.B01 eta2=0.017 peak=0.425
+reference genes, r(G1, G2/M log2 FC), A549, 5_vs_0	0.901
+reference genes, r(G1, G2/M log2 FC), HCT116, 5_vs_0	0.792
+reference genes, r(G1, G2/M log2 FC), HepG2, 5_vs_0	0.868
+reference genes, r(G1, G2/M log2 FC), MCF7, 5_vs_0	0.836
+reference genes, r(G1, G2/M log2 FC), A549, 15_vs_0	0.903
+reference genes, r(G1, G2/M log2 FC), HCT116, 15_vs_0	0.891
+reference genes, r(G1, G2/M log2 FC), HepG2, 15_vs_0	0.895
+reference genes, r(G1, G2/M log2 FC), MCF7, 15_vs_0	0.878
+reference genes, r(G1, G2/M log2 FC), A549, 30_vs_0	0.59
+reference genes, r(G1, G2/M log2 FC), HCT116, 30_vs_0	0.782
+reference genes, r(G1, G2/M log2 FC), HepG2, 30_vs_0	0.521
+reference genes, r(G1, G2/M log2 FC), MCF7, 30_vs_0	0.47

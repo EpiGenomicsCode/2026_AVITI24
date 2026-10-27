@@ -1,0 +1,135 @@
+{
+ "total_cells": 1177281,
+ "qc_pass_cells": 1086370,
+ "de_targets_fdr05": 93,
+ "de_rna_targets": 79,
+ "de_protein_targets": 14,
+ "replicate_r2_untreated_rna_min": 0.969,
+ "replicate_r2_untreated_protein_min": 0.941,
+ "periodic_targets": 106,
+ "cnn_legacy_16class_acc": 0.7,
+ "cnn_qc_16class_acc": 0.719,
+ "cnn_qc_4class_acc": 0.987,
+ "cnn_loro_4class_mean_acc": 0.917,
+ "apso_qc4_min_split_half_r": 0.97,
+ "hpa_true_line_ranks": {
+  "A549": 1,
+  "HCT116": 1,
+  "HepG2": 1,
+  "MCF7": 1
+ },
+ "hpa_relative_r": 0.62,
+ "mix3_A549_fraction_range": [
+  0.49,
+  0.51
+ ],
+ "single_cell_fano_fold_median": 1.19,
+ "pjnk_ratio_wells_positive": [
+  17,
+  20
+ ],
+ "pjnk_ratio_mean_log2": 0.077,
+ "neighbor_transfer_upper_frac_per_neighbor": {
+  "Mix-2": 0.021,
+  "Mix-3": 0.042
+ },
+ "neighbor_transfer_upper_frac_per_neighbor_perm": {
+  "Mix-2": 0.046,
+  "Mix-3": 0.072
+ },
+ "phase_variance_share_line": {
+  "5_vs_0": 0.89,
+  "15_vs_0": 0.9,
+  "30_vs_0": 0.95,
+  "30_vs_0_IEG_score": 0.96
+ },
+ "phase_variance_share_segment": {
+  "5_vs_0": 0.03,
+  "15_vs_0": 0.05,
+  "30_vs_0": 0.01,
+  "30_vs_0_IEG_score": 0.0
+ },
+ "phase_paired_hits": [
+  "HCT116 HSPA1A.B03 15_vs_0 0.46",
+  "HCT116 DDIT3.B07 30_vs_0 0.22",
+  "HCT116 JUN.B02 30_vs_0 0.34"
+ ],
+ "density_HCT116_sparse_crowded_log2FC": {
+  "R0418_5_early": [
+   -0.28,
+   -0.26
+  ],
+  "R0418_15_early": [
+   -0.52,
+   -0.38
+  ],
+  "R0421_5_early": [
+   -0.35,
+   -0.28
+  ],
+  "R0421_15_early": [
+   -0.38,
+   -0.3
+  ],
+  "R0927_30_ieg": [
+   1.24,
+   0.84
+  ]
+ },
+ "single_cell_fano_expected_uniform_median": 1.37,
+ "single_cell_fano_expected_50pct_median": 1.67,
+ "single_cell_fano_expected_20pct_median": 2.48,
+ "stressor_responsive_targets": 321,
+ "stressor_pairwise_r_min": 0.94,
+ "stressor_pairwise_r_median": 0.98,
+ "features_with_zero_well": 0,
+ "min_whole_cell_rna_well_counts": 259,
+ "max_fraction_significant": {
+  "A549 extended RNA": 0.32,
+  "A549 extended protein": 0.08,
+  "H2O2 time course RNA": 0.11,
+  "H2O2 time course protein": 0.27
+ },
+ "stain_enrichment_dna_range": [
+  1.8,
+  3.5
+ ],
+ "stain_enrichment_organelle_range": [
+  1.1,
+  2.2
+ ],
+ "nuclear_fraction_replicate_r_untreated": [
+  0.94,
+  0.99
+ ],
+ "nuclear_fraction_replicate_r_15min": [
+  0.4,
+  0.76
+ ],
+ "whole_cell_replicate_r_15min": [
+  0.09,
+  0.81
+ ],
+ "responsive_vs_matched_max_p_15min": 0.012,
+ "a549_decreased_nuclear_larger": [
+  40,
+  58
+ ],
+ "reference_periodic_overlap": [
+  86,
+  20
+ ],
+ "reference_responsive_15min": 20,
+ "reference_r_g1_g2m_15min": [
+  0.88,
+  0.9
+ ],
+ "heldout_line_accuracy": [
+  0.94,
+  0.98
+ ],
+ "heldout_time_accuracy": [
+  0.47,
+  0.52
+ ]
+}

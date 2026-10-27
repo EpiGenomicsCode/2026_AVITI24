@@ -1,0 +1,28 @@
+# Teton panel v1 (run R0927, 2024-09) -> v2 (2025 runs) feature-name harmonization.
+# type	v1_name	v2_name	note
+batch	P01	B01	protein barcoding batch
+batch	B01	B02	RNA batch shifted by one
+batch	B02	B03	RNA batch shifted by one
+batch	B03	B04	RNA batch shifted by one
+batch	B04	B05	RNA batch shifted by one
+batch	B05	B06	RNA batch shifted by one
+batch	B06	B07	RNA batch shifted by one
+protein	phos-AKT1	phosS473-AKT1	renamed epitope
+protein	phos-ATM	phosS1981-ATM	renamed epitope
+protein	JNK123	JNK1_JNK2_JNK3	renamed
+protein	phos-JNK123	phosT183-JNK1_phosT183-JNK2_phosT221-JNK3	renamed epitope
+protein	phos-JunD	phosS100-JunD_phosS73-cJun	renamed epitope
+protein	ERK12	ERK1_ERK2	renamed
+protein	phosTY-ERK12	phosT202-ERK1_phosY204-ERK2	renamed epitope
+protein	phos-PAK1	phosT212-PAK1	renamed epitope
+protein	phos-p27	phosS10-p27	renamed epitope
+protein	phos-Smad2	phosS467-Smad2	renamed epitope
+protein	phos-PDPK1	phosS393-PDPK1	renamed epitope
+protein	PKA	NA	v1 only (replaced by phosY1068-EGFR in v2); dropped
+protein	phosTY-CDK1	NA	v1 only (replaced by phosS237-NFAT2 in v2); dropped
+stain	WGA	Cell-Membrane	cell paint CP01
+stain	EBRedDot	Nucleus	cell paint CP01 (DNA)
+stain	Phalloidin	Actin	cell paint CP01
+stain	Calreticulin	Endoplasmic-Reticulum	cell paint CP02
+stain	GM130	Golgi-Apparatus	cell paint CP02
+stain	16s	Mitochondria	cell paint CP02

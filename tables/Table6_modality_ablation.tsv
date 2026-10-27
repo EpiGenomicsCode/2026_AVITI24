@@ -1,0 +1,29 @@
+features	n_features	task	accuracy
+RNA	344	cell line, train R0418 → test R0421	0.9861379108071812
+RNA	344	cell line, train R0418 → test R0927	0.9561573498964804
+RNA	344	line × time, random split (R0418+R0421)	0.6803489930370079
+RNA	344	time within line, train R0418 → test R0421	0.4996219970484237
+protein	48	cell line, train R0418 → test R0421	0.5562587795804326
+protein	48	cell line, train R0418 → test R0927	0.4790062111801242
+protein	48	line × time, random split (R0418+R0421)	0.354053623473624
+protein	48	time within line, train R0418 → test R0421	0.3640531426441269
+cell paint + area	13	cell line, train R0418 → test R0421	0.7727574443123756
+cell paint + area	13	cell line, train R0418 → test R0927	0.6354782608695653
+cell paint + area	13	line × time, random split (R0418+R0421)	0.4978961080341496
+cell paint + area	13	time within line, train R0418 → test R0421	0.3459853793969815
+RNA + protein	392	cell line, train R0418 → test R0421	0.9866473194300798
+RNA + protein	392	cell line, train R0418 → test R0927	0.9480082815734989
+RNA + protein	392	line × time, random split (R0418+R0421)	0.6982109889697958
+RNA + protein	392	time within line, train R0418 → test R0421	0.4837205026933092
+nuclear compartment	398	cell line, train R0418 → test R0421	0.945385220975286
+nuclear compartment	398	cell line, train R0418 → test R0927	0.8594120082815735
+nuclear compartment	398	line × time, random split (R0418+R0421)	0.6284873532195638
+nuclear compartment	398	time within line, train R0418 → test R0421	0.4688275129679329
+whole-cell compartment	398	cell line, train R0418 → test R0421	0.9883762214229481
+whole-cell compartment	398	cell line, train R0418 → test R0927	0.9637101449275363
+whole-cell compartment	398	line × time, random split (R0418+R0421)	0.7178254472527575
+whole-cell compartment	398	time within line, train R0418 → test R0421	0.4761331805909136
+all features	797	cell line, train R0418 → test R0421	0.988561460922184
+all features	797	cell line, train R0418 → test R0927	0.9691097308488613
+all features	797	line × time, random split (R0418+R0421)	0.7294179388418754
+all features	797	time within line, train R0418 → test R0421	0.47080303001318446
